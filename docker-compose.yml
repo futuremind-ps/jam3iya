@@ -1,0 +1,13 @@
+services:
+  jam3iya:
+    build: .
+    ports:
+      - "4000:4000"
+    environment:
+      # Change this before any real deployment.
+      JWT_SECRET: "change-me-to-a-long-random-secret"
+      SEED_DEMO: "1"
+    volumes:
+      - jam3iya-data:/app/data
+volumes:
+  jam3iya-data:
